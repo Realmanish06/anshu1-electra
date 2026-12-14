@@ -1,0 +1,8 @@
+name = "anshu1-electra-ai"
+main = "worker.js"
+compatibility_date = "2025-11-01"
+
+# For production, set this to the precise GitHub Pages origin after deployment.
+# Example: ALLOWED_ORIGIN = "https://YOUR-USERNAME.github.io"
+[vars]
+ALLOWED_ORIGIN = "*"
